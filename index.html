@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>FridgeConnect — Static</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="nav">
+  <div class="container">
+    <h1 class="logo">FridgeConnect</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#locations">Locations</a>
+      <a href="#get-involved">Get Involved</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container" id="home">
+  <section class="hero">
+    <h2>Community Food Sharing</h2>
+    <p>Welcome — this static build preserves interactivity and Airtable embeds.</p>
+  </section>
+
+  <section id="locations" class="section">
+    <h3>Locations</h3>
+    <div class="locations-grid">
+      <div class="card">
+        <h4>Chapel Hill Fridge</h4>
+        <p>Address: Chapel Hill</p>
+        <button class="btn" data-target="iframe-ch">Open Check-In Form</button>
+        <div class="embed-wrap" id="wrap-ch">
+          <!-- Airtable embed from original project -->
+          <iframe class="airtable-embed" id="iframe-ch"
+            src="https://airtable.com/embed/applVpNxTchBzWog8/shrVvzEnoSnprUKYw?viewControls=on"
+            frameborder="0" width="100%" height="533" style="background:transparent;border:1px solid #ccc;"></iframe>
+        </div>
+      </div>
+
+      <div class="card">
+        <h4>UNC Fridge</h4>
+        <p>Address: UNC Campus</p>
+        <button class="btn" data-target="iframe-unc">Open Check-In Form</button>
+        <div class="embed-wrap" id="wrap-unc">
+          <iframe class="airtable-embed" id="iframe-unc"
+            src="https://airtable.com/embed/appJuNvCqQkOpOqjC/shr2mPqmXSX630nRg?viewControls=on"
+            frameborder="0" width="100%" height="533" style="background:transparent;border:1px solid #ccc;"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="get-involved" class="section">
+    <h3>Get Involved</h3>
+    <p>Use the embedded Airtable forms above to submit updates and check-in.</p>
+    <form id="contact-form" class="card simple-form">
+      <label>Your name <input type="text" id="name" /></label>
+      <label>Message <textarea id="message"></textarea></label>
+      <button type="submit" class="btn primary">Send (demo)</button>
+    </form>
+    <div id="form-result" class="note"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>Made for demo — static version for GitHub Pages</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
